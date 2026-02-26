@@ -1,0 +1,37 @@
+[project]
+name = "stacks-nft-gaming"
+description = "On-chain NFT gaming platform on Stacks blockchain"
+authors = []
+telemetry = true
+cache_dir = "./.cache"
+
+[repl.analysis]
+passes = ["check_checker"]
+check_checker = { trusted_sender = false, trusted_caller = false, callee_filter = false }
+
+[contracts]
+
+[contracts.game-nft]
+path = "contracts/game-nft.clar"
+clarity_version = 2
+epoch = "2.5"
+
+[contracts.battle-arena]
+path = "contracts/battle-arena.clar"
+clarity_version = 2
+epoch = "2.5"
+
+[contracts.loot-box]
+path = "contracts/loot-box.clar"
+clarity_version = 2
+epoch = "2.5"
+
+[contracts.marketplace-gaming]
+path = "contracts/marketplace-gaming.clar"
+clarity_version = 2
+epoch = "2.5"
+
+[contracts.leaderboard]
+path = "contracts/leaderboard.clar"
+clarity_version = 2
+epoch = "2.5"
